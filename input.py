@@ -1,6 +1,5 @@
 #input() = A function which prompts a question and returns entered data as a string
 
-"""
 name =input("What is your name? ")
 print(f"The user's name is {name}")
 
@@ -15,7 +14,6 @@ age += 1
 
 print(f"The user's age is {age}")
 
-"""
 #input exercises
 
 
