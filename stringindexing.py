@@ -8,3 +8,4 @@ print(creditcardnumber[-4:])  # prints the last 4 digits
 print(creditcardnumber[-1])  # prints the last digit
 print(creditcardnumber[-8:-4:3])  # prints the 4 digits before the last 4 digits
 print(creditcardnumber[::5])  # prints every 5th digit
+
